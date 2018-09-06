@@ -1,0 +1,31 @@
+Please use the "Pages" menu on the right side to see Miniproject content.
+
+## Motivation
+Many cites and localities are interested in improving public health by encouraging larger proportions of bicycles, scooters, walking and mass transportation vs. automobiles.
+According to [WHO 2016](http://maps.who.int/airpollution/), 92% of the world's population lives in areas with air pollution exceeding WHO limits.
+One way to understand sources/trends driving local air pollution is by monitoring vehicle traffic vs. time.
+
+This project aims to count automobiles (trucks, cars) over time on city streets near the University.
+We do not assume special license plates, stickers or any other special vehicle type indication except its natural characteristics from the factory.
+This project assumes the student will know how to use essential Linux terminal-based programs including `ssh`.
+
+## Engineering objectives
+This miniproject is like that seen in certain job interviews, and tests several fundamental practical applications of ECE concepts expected at early career ECE jobs including:
+
+* applying loops to process streaming data
+* counting irregularly sized data
+* using imperfect sensors with messy data
+* reusing code effectively
+* constructing a framework to tackle a problem efficiently
+* seeking out information independently without getting lost in the details
+* using the terminal/shell command line
+* working with an embedded operating system
+
+## Assumptions
+Due to the limited time for this project, we make simplifying assumptions:
+* You can optionally choose to have your system work only during part of a 24-hour day. For example, daylight hours or nighttime, as the algorithm needed may be different for night vs. day.
+* no snow, rain, dust storm, high winds--a fair to good weather day
+* live data is not needed. While the devices have WiFi and Bluetooth, expect WiFi to be weak / unreliable.
+
+This is a short/fast project, so focus on the key issues and think about programming languages that are fast to develop in vs. the most CPU efficient (e.g. scripted vs. most compiled languages).
+Depending on what language/libraries you use, this can be done in as little as 25 lines of code.

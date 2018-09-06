@@ -1,0 +1,45 @@
+For simplicity "Pi" refers to the Raspberry Pi Zero W loaned to you by EC463 staff for this miniproject.
+
+## Operating system
+This category is 10% of the miniproject grade.
+There are very large numbers of tutorials on the web for this portion.
+
+You are responsible to:
+1. obtain a micro SD card -- we suggest a 16 GB or larger, with Class 10 / UHS-1 performance or better. This costs about $10 and you can keep it for yourself after the project.
+2. Install an operating system for the Pi on the micro SD card.
+3. install an SSH client on your computer to communicate with the Pi's SSH server that you enabled.
+4. retrieve the Pi's unique serial number in `/proc/cpuinfo` and put as file `.serial_number` in the top of your miniproject GitHub repo.
+
+
+## Programming
+35% of the miniproject grade is for the effectiveness, code quality, and output quality of the working code uploaded to GitHub and made accessible to EC463 staff, such that EC463 staff may run your code on a Pi Zero W as part of the evaluation to reproduce your results.
+Evaluation factors include:
+* reinventing the wheel: making your own algorithms akin to library functions is not always an effective use of time (e.g. on the job, grad school).
+* code quality: are user functions used (if appropriate) or is the code a giant monolithic block.
+* code length: generally we do *not* expect hundreds of lines of code. This project can be done in much less than 100 lines of code.
+* readability/style: appropriate comments in the code such that colleagues can understand, and that demonstrate team understanding to EC463 staff
+
+In general, when considering which programming language to use, the engineer should be thinking about:
+* development time (particularly in prototypes like this)
+* hardware libraries (in this case, which languages have easy access to the Pi NoIR camera?)
+* software libraries (which languages easily deal with 3-D and 4-D image data arrays)
+* availability (which languages are easy to install and run efficiently on a Pi?)
+
+Remember: We know that most EC463 students don't have background in machine learning / computer vision.
+We and your future supervisors and colleagues expect that you can make a reasonable first pass at this task using readily available information and examples.
+
+## Report
+35% of the miniproject grade is for the report.
+About a **2 page report** is expected. 
+Figures/images/videos aren't part of the page count.
+3 or 4 pages is also fine; don't be excessively short or long in your report length please.
+In the report, explain your results with content including:
+* Estimate the system performance with regard to false detection and false negatives.
+* How do you think the system could be improved? (E.g. accuracy, energy)
+* explain a bit about your chosen algorithm. Chances are you're using library functions--why did you choose them? (Performance, accuracy, ...)
+* Whether or not you use a user-defined function, indicate why it was or wasn't a good idea to use a user-defined function for your code.
+
+Remember: We are assuming this is perhaps the first time you've tried to process streaming video. However, there is a lot of information and examples on the Web for video processing tasks like this, so we expect you to perform well according to your peers.
+
+## Individual contribution
+20% of the grade is based on evidence of individual contribution to the project as seen from software and design contribution.
