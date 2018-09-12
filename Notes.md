@@ -12,9 +12,12 @@ You can connect to the Raspberry Pi running Raspbian in several ways, including:
 You also have the option of using an HDMI cable (provided by you) to connect the Pi to an HDMI monitor for initial setup.
 However we expect by project completion that the team has made the Pi boot and run/work by itself, without a monitor constantly plugged in.
 
+**Important** change the Raspberry Pi default password--BU is constantly scanned, every computer hundreds or thousands of times a day by hackers. Numerous previous teams have had Raspberry Pi's (and other SSH servers with default passwords) hacked shortly after setup since they didn't change the default password.
+
 ### WiFi
 You can connect the Pi to Internet via a phone hotspot, USB-Ethernet adapter, or WiFi.
-BU's 802.1x WiFi can be configured by editing `/etc/wpa_supplicant/wpa_supplicant.conf`
+BU's 802.1x WiFi can be configured by editing `/etc/wpa_supplicant/wpa_supplicant.conf`.
+However, using 802.1x with a Raspberry Pi is not recommended due to risks of others getting your BU login info, with which they could do anything. 
 ```
 network={
 ssid="BU (802.1x)"
