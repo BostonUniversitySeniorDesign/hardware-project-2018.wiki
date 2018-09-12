@@ -31,11 +31,7 @@ The easiest way to handle this is to:
 
 ---
 
-> libcblas.so.3 missing
-
-`apt install libatlas-base-dev`
-
----
-> libjasper.so.1 missing
-
-`apt install libjasper-dev`
+If you get various import error with `import cv2`, here are the usual libraries you need:
+```sh
+apt install libwebp-dev libtiff-dev libjasper-dev libilmbase-dev libopenexr-dev libgstreamer1.0-dev libavcodec-dev libavformat-dev libswscale-dev libqtgui4 libqt4-test
+```
