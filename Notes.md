@@ -12,7 +12,7 @@ You can connect to the Raspberry Pi running Raspbian in several ways, including:
 You also have the option of using an HDMI cable (provided by you) to connect the Pi to an HDMI monitor for initial setup.
 However we expect by project completion that the team has made the Pi boot and run/work by itself, without a monitor constantly plugged in.
 
-## WiFi
+### WiFi
 You can connect the Pi to Internet via a phone hotspot, USB-Ethernet adapter, or WiFi.
 BU's 802.1x WiFi can be configured by editing `/etc/wpa_supplicant/wpa_supplicant.conf`
 ```
