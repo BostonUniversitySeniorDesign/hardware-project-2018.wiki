@@ -11,3 +11,29 @@ You can connect to the Raspberry Pi running Raspbian in several ways, including:
 
 You also have the option of using an HDMI cable (provided by you) to connect the Pi to an HDMI monitor for initial setup.
 However we expect by project completion that the team has made the Pi boot and run/work by itself, without a monitor constantly plugged in.
+
+
+## Python
+For those who choose to use Python, here are a few tips:
+
+---
+
+Error: 
+
+> libf77blas.so.3 cannot open shared object file
+
+This means that Numpy was installed (probably via `pip`) without `libblas-dev` installed first.
+The easiest way to handle this is to:
+1. `pip uninstall numpy`
+2. `apt install python3-numpy`
+
+---
+
+> libcblas.so.3 missing
+
+`apt install libatlas-base-dev`
+
+---
+> libjasper.so.1 missing
+
+`apt install libjasper-dev`
