@@ -13,7 +13,21 @@ You also have the option of using an HDMI cable (provided by you) to connect the
 However we expect by project completion that the team has made the Pi boot and run/work by itself, without a monitor constantly plugged in.
 
 ## WiFi
-You can connect the Pi to Internet via a phone hotspot, USB-Ethernet adapter, or on [BU 802.1x](https://www.scivision.co/connecting-to-boston-universitys-802-1x-wifi-from-a-linux-device/)
+You can connect the Pi to Internet via a phone hotspot, USB-Ethernet adapter, or WiFi.
+BU's 802.1x WiFi can be configured by editing `/etc/wpa_supplicant/wpa_supplicant.conf`
+```
+network={
+ssid="BU (802.1x)"
+
+key_mgmt=WPA-EAP
+pairwise=CCMP TKIP
+eap=TTLS PEAP MSCHAPV2
+identity="Your BU login"
+password="your Kerberos Password: be aware others can read this file!"
+phase2="auth=MSCHAPV2"
+}
+```
+Note that anyone who finds your SD card would be able to read your BU Kerberos password, so I avoid using BU 802.1x WiFi with devices like the Raspberry Pi.
 
 ## Python
 For those who choose to use Python, here are a few tips:
