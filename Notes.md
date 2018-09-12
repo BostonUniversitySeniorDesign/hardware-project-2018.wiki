@@ -19,19 +19,43 @@ You can connect the Pi to Internet via a phone hotspot, USB-Ethernet adapter, or
 For those who choose to use Python, here are a few tips:
 
 ---
+Debian is perhaps the last major Linux distribution to default to Python 2.
+Since most programs require Python 3, use commands on Debian like:
+```sh
+python3 myprog.py
+
+python3 -m pip install mypkg
+```
+to ensure that Python 3 instead of Python 2 is used.
+
+---
 
 Error: 
 
 > libf77blas.so.3 cannot open shared object file
 
-This means that Numpy was installed (probably via `pip`) without `libblas-dev` installed first.
+This means that Numpy was installed (probably via `pip`) without BLAS development libraries installed first.
 The easiest way to handle this is to:
 1. `pip uninstall numpy`
 2. `apt install python3-numpy`
 
 ---
 
-If you get various import error with `import cv2`, here are the usual libraries you need:
+If you get various import errors or library missing errors with `import cv2`, here are the usual libraries you need:
 ```sh
 apt install libwebp-dev libtiff-dev libjasper-dev libilmbase-dev libopenexr-dev libgstreamer1.0-dev libavcodec-dev libavformat-dev libswscale-dev libqtgui4 libqt4-test
 ```
+
+## Headless X11
+If you find yourself with an application that needs to have X11 running, even though you're not actually using a display with a device, virtual framebuffers can be a workaround:
+
+1. install XVFB
+   ```sh
+   apt install xvfb
+   ```
+2. create a file ~/xvfb.sh:
+   ```sh
+   #!/bin/bash
+   Xvfb :99 -screen 0 1024x768x16 &
+   export DISPLAY=:99
+   ```
