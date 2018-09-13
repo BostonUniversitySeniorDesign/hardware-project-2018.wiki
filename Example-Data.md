@@ -5,7 +5,10 @@ as in the video below, where the left panel shows the magnitude of the differenc
 
 (Click preview to view video)
 
-[![Alt text](https://img.youtube.com/vi/IjHmZZMT9O4/0.jpg)](https://www.youtube.com/watch?v=IjHmZZMT9O4)
+[![hand waving](https://img.youtube.com/vi/IjHmZZMT9O4/0.jpg)](https://www.youtube.com/watch?v=IjHmZZMT9O4)
 
 This is the beginnings of just one of many ways the problem can be tackled.
 The first time I did the project to show feasibility, I did it using another method altogether.
+
+[![cars on highway](https://img.youtube.com/vi/8CbgAg_twcc/0.jpg)](https://www.youtube.com/watch?v=8CbgAg_twcc)
+
