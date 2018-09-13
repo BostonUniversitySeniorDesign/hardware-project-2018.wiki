@@ -32,6 +32,10 @@ phase2="auth=MSCHAPV2"
 ```
 Note that anyone who finds your SD card would be able to read your BU Kerberos password, so I avoid using BU 802.1x WiFi with devices like the Raspberry Pi.
 
+## Editing video
+`ffmpeg` is a universal tool for editing and viewing video
+
+
 ## Python
 For those who choose to use Python, here are a few tips:
 
