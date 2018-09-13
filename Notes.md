@@ -5,9 +5,12 @@ SSH is universally used to remotely access embedded computers.
 [Enable SSH server](https://www.raspberrypi.org/documentation/remote-access/ssh/)
 on the Pi by putting an empty file named `ssh` into SD card `/boot` partition.
 
+
 You can connect to the Raspberry Pi running Raspbian in several ways, including:
 * [SSH over micro-USB](https://learn.adafruit.com/turning-your-raspberry-pi-zero-into-a-usb-gadget/ethernet-gadget)
 * micro-USB to Ethernet adapter (provided by you)
+
+In general, some micro USB cables are "charge-only", they don't make a data connection. There isn't an easy way to tell this besides swapping with a known good microUSB data cable.
 
 You also have the option of using an HDMI cable (provided by you) to connect the Pi to an HDMI monitor for initial setup.
 However we expect by project completion that the team has made the Pi boot and run/work by itself, without a monitor constantly plugged in.
