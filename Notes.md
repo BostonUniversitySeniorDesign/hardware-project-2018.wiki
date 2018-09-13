@@ -35,6 +35,8 @@ Note that anyone who finds your SD card would be able to read your BU Kerberos p
 ## Editing video
 `ffmpeg` is a universal tool for editing and viewing video
 
+* lossless video time cut `ffmpeg -i raw.avi -ss 00:10 -c:v copy rawcut.avi`
+
 
 ## Python
 For those who choose to use Python, here are a few tips:
