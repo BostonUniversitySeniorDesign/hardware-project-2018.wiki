@@ -17,8 +17,8 @@ In the image processing realm, for #2 I have seen either:
 For #3 output data, a wide variety of files are used, whether NoSQL, CSV, HDF5, and similar. I would consider something simple like HDF5 for #2 and #3, but it's your choice.
 
 ## HDF5
-HDF5 is a universal, self-describing, compact, lossless data format with easy access from popular programming languages.
-For example, in Python:
+HDF5 is a universal, self-describing, compact, lossless, performant data format with easy access from popular programming languages.
+For example, in Python a 3-D array is written to HDF5 by:
 ```python
 import h5py
 import numpy as np
