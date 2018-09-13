@@ -36,6 +36,7 @@ Note that anyone who finds your SD card would be able to read your BU Kerberos p
 `ffmpeg` is a universal tool for editing and viewing video
 
 * lossless video time cut `ffmpeg -i raw.avi -ss 00:10 -c:v copy rawcut.avi`
+* rotate video (lossy unless lossless codecs used) `ffmpeg -i raw.avi -vf "transpose=2" -c:v ffv1 rawrot.avi`
 
 
 ## Python
