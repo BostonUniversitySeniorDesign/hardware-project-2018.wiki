@@ -10,4 +10,4 @@ Cropping the video and reducing resolution are two ways to increase processing s
 
 ## running unattended code
 `cron` can be used to run code at bootup, or `/etc/rc.local`. 
-To start a program and then disconnect, consider `screen`
+To start a program and then disconnect while the code continues running, consider `screen`.
