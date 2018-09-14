@@ -1,5 +1,10 @@
 For simplicity "Pi" refers to the Raspberry Pi Zero W loaned to you by EC463 staff for this miniproject.
 
+The essential task is to estimate relative numbers of automobiles traveling a segment of road vs. time.
+For example, relatively how many automobiles pass a road segment per 10 minute interval.
+A system that tracks cars at 30 fps is probably impractical with a Pi Zero, but getting a car count once per second or once per 10 seconds is doable with a Pi Zero.
+In fact, since we don't have enough CPU to track cars, what we can do instead is to deliberately just update once every second or few seconds and assume by then the cars we already counted have passed out of our region of interest.
+
 ## Operating system
 This category is 10% of the miniproject grade.
 There are very large numbers of tutorials on the web for this portion.
