@@ -12,7 +12,7 @@ Instead you have a weak CPU and mediocre sensor, and have to make relative estim
 The fundamental reason for this assignment is to bring everyone's skill level up to where they can:
 1. load an embedded computer with a program that runs by itself (without keyboard, monitor)
 2. collect sensor data and process that data on the embedded system to a small output file (automobiles per unit time filesize is kilobytes or megabytes instead of video gigabytes or terabytes)
-3. basic analysis of algorithm and interpreting algorithm output
+3. basic analysis of algorithm and interpreting algorithm output (what does this plot mean, why didn't it perform as well as desired)
 
 These 3 factors have been very problematic for a small subset of teams each year, to where they did not come close to completing projects that for most teams (with these essential undergraduate ECE skills) would be doable.
 
