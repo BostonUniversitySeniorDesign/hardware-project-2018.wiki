@@ -44,7 +44,7 @@ In the report, explain your results with content including:
 * explain a bit about your chosen algorithm. Chances are you're using library functions--why did you choose them? (Performance, accuracy, ...)
 * Whether or not you use a user-defined function, indicate why it was or wasn't a good idea to use a user-defined function for your code.
 
-Remember: We are assuming this is perhaps the first time you've tried to process streaming video. However, there is a lot of information and examples on the Web for video processing tasks like this, so we expect you to perform well according to your peers.
+Remember: We are assuming this is perhaps the first time you've tried to process streaming video. However, there is a lot of information and examples on the Web for video processing tasks like this, so we expect you to perform well relative to your peers.
 
 ## Individual contribution
 20% of the grade is based on evidence of individual contribution to the project as seen from software and design contribution.
