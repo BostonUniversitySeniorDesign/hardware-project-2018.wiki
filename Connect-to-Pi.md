@@ -4,7 +4,7 @@ on the Pi by putting an empty file named `ssh` into SD card `/boot` partition.
 
 
 You can connect to the Raspberry Pi running Raspbian in several ways, including:
-* [SSH over micro-USB](https://learn.adafruit.com/turning-your-raspberry-pi-zero-into-a-usb-gadget/ethernet-gadget)
+* [SSH over micro-USB](https://learn.adafruit.com/turning-your-raspberry-pi-zero-into-a-usb-gadget/ethernet-gadget) (most use this)
 * micro-USB to Ethernet adapter (optional, provided by you)
 
 In general, some micro USB cables are "charge-only", they don't make a data connection. There isn't an easy way to tell this besides swapping with a known good microUSB data cable.
