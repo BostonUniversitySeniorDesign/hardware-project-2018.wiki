@@ -12,3 +12,4 @@ The first time I did the project to show feasibility, I did it using another met
 
 [![cars on highway](https://img.youtube.com/vi/8CbgAg_twcc/0.jpg)](https://www.youtube.com/watch?v=8CbgAg_twcc)
 
+[![car detection](https://img.youtube.com/vi/GdZNIYrxxik/0.jpg)](https://www.youtube.com/watch?v=GdZNIYrxxik)
