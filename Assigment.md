@@ -2,7 +2,7 @@ For simplicity "Pi" refers to the Raspberry Pi Zero W loaned to you by EC463 sta
 
 The essential task is to estimate relative numbers of automobiles traveling a segment of road vs. time.
 For example, relatively how many automobiles pass a road segment per 10 minute interval, or other interval of your choice. 
-Probably the interval should be about 10 minutes or less to be useful considering dynamic traffic patterns in cities.
+The interval should be about 10 minutes or less to be useful considering dynamic traffic patterns in cities.
 A system that tracks cars at 30 fps is probably impractical with a Pi Zero, but getting a car count once per second or once per 10 seconds is doable with a Pi Zero.
 In fact, since we don't have enough CPU to track cars, what we can do instead is to deliberately just update once every second or few seconds and assume by then the cars we already counted have passed out of our region of interest.
 
@@ -21,7 +21,14 @@ You are responsible to:
 
 
 ## Programming
-35% of the miniproject grade is for the effectiveness, code quality, and output quality of the working code uploaded to GitHub and made accessible to EC463 staff, such that EC463 staff may run your code on a Pi Zero W as part of the evaluation to reproduce your results.
+35% of the miniproject grade is for the effectiveness, code quality, and output quality of the working code uploaded to GitHub and made accessible to EC463 staff. 
+EC463 staff may run your code on a Pi Zero W as part of the evaluation to reproduce your results.
+
+We expect you will output a file that contains estimated number of cars traveling the road segment per time interval (10 minute interval or less).
+It isn't necessary to make a database for this.
+For example, it could be simply a CSV or HDF5 file with timestamps and estimated number of cars per time interval.
+The idea is that you couldn't store all the video on the SD card, you would store only this output file which is far smaller in filesize than the video.
+
 Evaluation factors include:
 * reinventing the wheel: making your own algorithms akin to library functions is not always an effective use of time (e.g. on the job, grad school).
 * code quality: are user functions used (if appropriate) or is the code a giant monolithic block.
@@ -46,7 +53,7 @@ In the report, explain your results with content including:
 * Estimate the system performance with regard to false detection and false negatives.
 * How do you think the system could be improved? (E.g. accuracy, energy)
 * explain a bit about your chosen algorithm. Chances are you're using library functions--why did you choose them? (Performance, accuracy, ...)
-* Whether or not you use a user-defined function, indicate why it was or wasn't a good idea to use a user-defined function for your code.
+* from the output file you created (for example, CSV, HDF5, etc.) plot the estimated number of cars traveling the road segment per time interval (10 minute or less time interval)
 
 Remember: We are assuming this is perhaps the first time you've tried to process streaming video. However, there is a lot of information and examples on the Web for video processing tasks like this, so we expect you to perform well relative to your peers.
 
