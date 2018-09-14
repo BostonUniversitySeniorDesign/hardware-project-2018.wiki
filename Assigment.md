@@ -5,6 +5,9 @@ For example, relatively how many automobiles pass a road segment per 10 minute i
 A system that tracks cars at 30 fps is probably impractical with a Pi Zero, but getting a car count once per second or once per 10 seconds is doable with a Pi Zero.
 In fact, since we don't have enough CPU to track cars, what we can do instead is to deliberately just update once every second or few seconds and assume by then the cars we already counted have passed out of our region of interest.
 
+This problem is representative of many Senior Design projects and real world projects in that you don't have enough CPU power, don't have a wide array of sensors, or enough battery power, etc. to track things exactly.
+Instead you have a weak CPU and mediocre sensor, and have to make relative estimates.
+
 ## Operating system
 This category is 10% of the miniproject grade.
 There are very large numbers of tutorials on the web for this portion.
