@@ -14,7 +14,7 @@ The fundamental reason for this assignment is to bring everyone's skill level up
 2. collect sensor data and process that data on the embedded system to a small output file (automobiles per unit time filesize is kilobytes or megabytes instead of video gigabytes or terabytes)
 3. basic analysis of algorithm -- student understands a bit about library they're using
 
-These 3 factors have been very problematic for a small subset of teams each year, to where they could not come close to completing projects that for most teams (with these essential undergraduate ECE skills) would be doable.
+These 3 factors have been very problematic for a small subset of teams each year, to where they did not come close to completing projects that for most teams (with these essential undergraduate ECE skills) would be doable.
 
 ## Operating system
 This category is 10% of the miniproject grade.
