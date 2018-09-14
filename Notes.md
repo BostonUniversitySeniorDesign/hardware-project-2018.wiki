@@ -45,6 +45,11 @@ Note that anyone who finds your SD card would be able to read your BU Kerberos p
 ## Python
 For those who choose to use Python, here are a few tips:
 
+
+### sudo
+In general with any operating system, one should not use Administrator or `sudo` unless they really need to.
+The most typical case is `sudo apt install`.
+
 ### Version
 Debian is perhaps the last major Linux distribution to default to Python 2.
 Since most programs require Python 3, use commands on Debian like:
@@ -54,6 +59,7 @@ python3 myprog.py
 python3 -m pip install mypkg
 ```
 to ensure that Python 3 instead of Python 2 is used.
+Do not use `sudo` with `pip` to avoid making a big mess.
 
 ### Numpy
 Error: 
