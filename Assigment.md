@@ -51,6 +51,8 @@ In general, when considering which programming language to use, the engineer sho
 Remember: We know that most EC463 students don't have background in machine learning / computer vision.
 We and your future supervisors and colleagues expect that you can make a reasonable first pass at this task using readily available information and examples.
 
+**You can assume the camera will be in one location, the algorithm doesn't have to work at multiple camera locations e.g. highway vs. street. Pick one location you like that has a reasonable amount of traffic i.e. not a dead end street or alleyway**
+
 ## Report
 35% of the miniproject grade is for the report.
 About a **2 page report** is expected. 
