@@ -1,4 +1,5 @@
-Please use the "Pages" menu on the right side to see Miniproject content.
+
+[![car detection](https://img.youtube.com/vi/GdZNIYrxxik/0.jpg)](https://www.youtube.com/watch?v=GdZNIYrxxik)
 
 ## Motivation
 Many cites and localities are interested in improving public health by encouraging larger proportions of bicycles, scooters, walking and mass transportation vs. automobiles.
