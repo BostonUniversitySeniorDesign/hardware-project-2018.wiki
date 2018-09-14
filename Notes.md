@@ -66,7 +66,9 @@ The easiest way to handle this is to:
 1. `pip uninstall numpy`
 2. `apt install python3-numpy`
 
----
+### OpenCV
+For any language, you don't want to compile OpenCV on a Pi Zero as that would take hours.
+For OpenCV in Python in general I simply use [opencv-python](https://pypi.org/project/opencv-python/)
 
 If you get various import errors or library missing errors with `import cv2`, here are the usual libraries you need:
 ```sh
