@@ -3,11 +3,18 @@ For simplicity "Pi" refers to the Raspberry Pi Zero W loaned to you by EC463 sta
 The essential task is to estimate relative numbers of automobiles traveling a segment of road vs. time.
 For example, relatively how many automobiles pass a road segment per 10 minute interval, or other interval of your choice. 
 The interval should be about 10 minutes or less to be useful considering dynamic traffic patterns in cities.
-A system that tracks cars at 30 fps is probably impractical with a Pi Zero, but getting a car count once per second or once per 10 seconds is doable with a Pi Zero.
+A system that tracks cars at 30 fps is probably impractical with a Pi Zero, but getting an automobile count once per second or once per 10 seconds is doable with a Pi Zero.
 In fact, since we don't have enough CPU to track cars, what we can do instead is to deliberately just update once every second or few seconds and assume by then the cars we already counted have passed out of our region of interest.
 
 This problem is representative of many Senior Design projects and real world projects in that you don't have enough CPU power, don't have a wide array of sensors, or enough battery power, etc. to track things exactly.
 Instead you have a weak CPU and mediocre sensor, and have to make relative estimates.
+
+The fundamental reason for this assignment is to bring everyone's skill level up to where they can:
+1. load an embedded computer with a program that runs by itself (without keyboard, monitor)
+2. collect sensor data and process that data on the embedded system to a small output file (automobiles per unit time filesize is kilobytes or megabytes instead of video gigabytes or terabytes)
+3. basic analysis of algorithm -- student understands a bit about library they're using
+
+These 3 factors have been very problematic for a small subset of teams each year, to where they could not come close to completing projects that for most teams (with these essential undergraduate ECE skills) would be doable.
 
 ## Operating system
 This category is 10% of the miniproject grade.
