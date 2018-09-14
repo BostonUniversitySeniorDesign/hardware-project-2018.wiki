@@ -45,7 +45,7 @@ Note that anyone who finds your SD card would be able to read your BU Kerberos p
 ## Python
 For those who choose to use Python, here are a few tips:
 
----
+### Version
 Debian is perhaps the last major Linux distribution to default to Python 2.
 Since most programs require Python 3, use commands on Debian like:
 ```sh
@@ -55,8 +55,7 @@ python3 -m pip install mypkg
 ```
 to ensure that Python 3 instead of Python 2 is used.
 
----
-
+### Numpy
 Error: 
 
 > libf77blas.so.3 cannot open shared object file
