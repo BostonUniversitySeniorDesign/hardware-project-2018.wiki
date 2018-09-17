@@ -1,6 +1,7 @@
 Computer Vision and Machine Learning algorithms are burdensome on a CPU like the Pi Zero--they run very slowly.
 Consider low-dimensional techniques exploiting the observational geometry--this is a first step to almost any remote sensing problem.
 You may find you don't need CV or ML techniques at all for this problem.
+The combination of facts below can be exploited with the h.264 motion compression data output for example by the PiCamera library.
 
 ## Automobile characteristics
 A couple things distinctive about traveling automobiles are that they are
