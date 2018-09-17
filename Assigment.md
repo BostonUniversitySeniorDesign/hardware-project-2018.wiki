@@ -54,7 +54,10 @@ We and your future supervisors and colleagues expect that you can make a reasona
 35% of the miniproject grade is for the report.
 Roughly the equivalent of a 2 page report (not counting images, video) is expected.
 We aren't concerned with exact report length, just get your message across well.
-**To turn in the report** please create a Wiki within your miniproject GitHub repo, as this is easy for teammates to edit concurrently.
+
+**To turn in the report** please create a Wiki within your miniproject GitHub repo, as this is easy for teammates to edit concurrently, and easy for staff to view.
+We do _not_ want an emailed copy of your report.
+Thanks.
 
 In the report, explain your results with content including:
 * Estimate the system performance with regard to false detection and false negatives.
