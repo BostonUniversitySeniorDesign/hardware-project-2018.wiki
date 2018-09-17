@@ -75,7 +75,7 @@ Again we know the counting may be rudimentary.
 What we are most looking for is that:
 1. Pi boots and runs program by itself
 2. This program outputs a small data file of car count vs. time, having processed the video onboard the Pi to produce this output file
-3. You generate plot(s) and can explain what you did in a reasonable way.
+3. You generate plot(s) on your laptop having copied over this small output data file, and can explain what you did in a reasonable way.
 
 Just having unprocessed video and hand-counted cars would result in a low grade for example.
 We are grading this having in mind that your team may never before have processed video or used computer vision/machine learning, but that you have had a signal processing and programming class.
