@@ -30,4 +30,4 @@ Due to the limited time for this project, we make simplifying assumptions:
 * live data is not needed. While the devices have WiFi and Bluetooth, expect WiFi to be weak / unreliable.
 
 This is a short/fast project, so focus on the key issues and think about programming languages that are fast to develop in vs. the most CPU efficient (e.g. scripted vs. most compiled languages).
-Depending on what language/libraries you use, this can be done in as little as 25 lines of code.
+Depending on what language/libraries you use, this can be done in as little as 25 lines of code (plus another 10 or so lines to write the automobile count vs time to disk and other housekeeping tasks).
