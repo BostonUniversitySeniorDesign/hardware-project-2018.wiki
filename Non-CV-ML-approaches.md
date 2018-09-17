@@ -1,6 +1,6 @@
 Computer Vision and Machine Learning algorithms are burdensome on a CPU like the Pi Zero--they run very slowly.
 Consider low-dimensional techniques exploiting the observational geometry--this is a first step to almost any remote sensing problem.
-You may find you don't need CV or ML techniques at all for this problem.
+You may find you don't need OpenCV or ML libraries for this problem.
 The combination of facts below can be 
 [exploited](https://github.com/BostonUniversitySeniorDesign/hardware-project-2018/wiki/Example-Data) 
 with the h.264 motion compression data output for example by the 
