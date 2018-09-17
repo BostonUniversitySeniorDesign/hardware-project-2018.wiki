@@ -74,7 +74,7 @@ Remember: We are assuming this is perhaps the first time you've tried to process
 Again we know the counting may be rudimentary.
 What we are most looking for is that:
 1. Pi boots and runs program by itself
-2. This program outputs a small data file of car count vs. time
+2. This program outputs a small data file of car count vs. time, having processed the video onboard the Pi to produce this output file
 3. You generate plot(s) and can explain what you did in a reasonable way.
 
 Just having unprocessed video and hand-counted cars would result in a low grade for example.
