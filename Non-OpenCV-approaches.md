@@ -6,7 +6,6 @@ You may find you don't need CV or ML techniques at all for this problem.
 A couple things distinctive about traveling automobiles are that they are
 * large -- the biggest things moving except perhaps for trains in most cases
 * fast -- a lot faster than bicycles and pedestrians except in highly congested areas
-* spatially distinct -- in most cases, automobiles don't share travel lanes with pedestrians
 
 ## Spatial constraints
 Let's assume the automobiles are restricted to a single lane within our field of view.
