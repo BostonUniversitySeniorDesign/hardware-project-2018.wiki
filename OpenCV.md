@@ -3,7 +3,9 @@ OpenCV is not necessary for this project, but for those who so choose, here are 
 
 For any language, you don't want to compile OpenCV on a Pi Zero as that would take hours.
 For OpenCV in Python in general I simply use [opencv-python](https://pypi.org/project/opencv-python/).
-Note: there is semmingly a bug in the PyPi 3.4.3 release for ARMv6 that gives an error like:
+
+## Install
+Note: there is seemingly a bug in the PyPi 3.4.3 release for ARMv6 that gives an error like:
 
 > THESE PACKAGE DO NOT MATCH THE HASHES FROM THE REQUIREMENTS FILE
 
@@ -16,3 +18,15 @@ If you get various import errors or library missing errors with `import cv2`, he
 ```sh
 apt install libatlas-base-dev libwebp-dev libtiff-dev libjasper-dev libilmbase-dev libopenexr-dev libgstreamer1.0-dev libavcodec-dev libavformat-dev libswscale-dev libqtgui4 libqt4-test
 ```
+
+## Writing video
+OpenCV's VideoWriter function will happily and silently fail, writing empty files (or none at all) if it is not initialized correctly.
+
+```python
+import cv2
+
+fourcc = cv2.VideoWriter_fourcc(*'MJPG')
+
+hv = cv2.VideoWriter('my.avi', fourcc, fps=10, frameSize=(640, 480))
+```
+The "frameSize" is best set programatically (.shape of your image) because VideoWriter will silently fail and write empty files if it's not exactly right.
