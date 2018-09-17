@@ -1,0 +1,19 @@
+Computer Vision and Machine Learning algorithms are burdensome on a CPU like the Pi Zero--they run very slowly.
+Consider low-dimensional techniques exploiting the observational geometry--this is a first step to almost any remote sensing problem.
+You may find you don't need CV or ML techniques at all for this problem.
+
+## Automobile characteristics
+A couple things distinctive about traveling automobiles are that they are
+* large -- the biggest things moving except perhaps for trains in most cases
+* fast -- a lot faster than bicycles and pedestrians except in highly congested areas
+* spatially distinct -- in most cases, automobiles don't share travel lanes with pedestrians
+
+## Spatial constraints
+Let's assume the automobiles are restricted to a single lane within our field of view.
+Assuming we're near at a highway interchange or intersection, automobiles tend to stay in their lane.
+Can this fact be exploited to reduce a 2-D spatial problem to a 1-D spatial problem?
+
+## Temporal constraints
+Assume most of the time the automobiles are moving at a constant rate in the field of view (at least for a given block of time).
+Perhaps we could eliminate the need to track individual cars if we make our sampling time (frames/second) slow enough so that most of the time, a particular automobile has passed out of the field of view before the next sample (image) is taken?
+
