@@ -38,5 +38,5 @@ python3 -m pip install opencv-python==3.4.2
 
 If you get various import errors or library missing errors with `import cv2`, here are the usual libraries you need:
 ```sh
-apt install libwebp-dev libtiff-dev libjasper-dev libilmbase-dev libopenexr-dev libgstreamer1.0-dev libavcodec-dev libavformat-dev libswscale-dev libqtgui4 libqt4-test
+apt install libatlas-base-dev libwebp-dev libtiff-dev libjasper-dev libilmbase-dev libopenexr-dev libgstreamer1.0-dev libavcodec-dev libavformat-dev libswscale-dev libqtgui4 libqt4-test
 ```
