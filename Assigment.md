@@ -9,12 +9,10 @@ In fact, since we don't have enough CPU to track cars, what we can do instead is
 This problem is representative of many Senior Design projects and real world projects in that you don't have enough CPU power, don't have a wide array of sensors, or enough battery power, etc. to track things exactly.
 Instead you have a weak CPU and mediocre sensor, and have to make relative estimates.
 
-The fundamental reason for this assignment is to bring everyone's skill level up to where they can:
+The fundamental reason for (and expectations for) this assignment is to bring everyone's skill level up for tasks like:
 1. load an embedded computer with a program that runs by itself (without keyboard, monitor)
-2. collect sensor data and process that data on the embedded system to a small output file (automobiles per unit time filesize is kilobytes or megabytes instead of video gigabytes or terabytes)
+2. collect sensor (video) data and **process that data _on the embedded system_ to a small output file** (automobiles per unit time filesize is kilobytes or megabytes instead of raw video gigabytes or terabytes)
 3. basic analysis of algorithm and interpreting algorithm output (what does this plot mean, why didn't it perform as well as desired).  The plots would typically be generated on your laptop from the data file output from the Pi.
-
-These 3 factors have been very problematic for a small subset of teams each year, to where they did not come close to completing projects that for most teams (with these essential undergraduate ECE skills) would be doable.
 
 ## Operating system
 This category is 10% of the miniproject grade.
@@ -38,7 +36,6 @@ The idea is that you couldn't store all the video on the SD card, you would stor
 
 Evaluation factors include:
 * reinventing the wheel: making your own algorithms akin to library functions is not always an effective use of time (e.g. on the job, grad school).
-* code quality: are user functions used (if appropriate) or is the code a giant monolithic block.
 * code length: generally we do *not* expect hundreds of lines of code. This project can be done in much less than 100 lines of code.
 * readability/style: appropriate comments in the code such that colleagues can understand, and that demonstrate team understanding to EC463 staff
 
@@ -55,9 +52,10 @@ We and your future supervisors and colleagues expect that you can make a reasona
 
 ## Report
 35% of the miniproject grade is for the report.
-About a **2 page report** is expected. 
-Figures/images/videos aren't part of the page count.
-3 or 4 pages is also fine; don't be excessively short or long in your report length please.
+Roughly the equivalent of a 2 page report (not counting images, video) is expected.
+We aren't concerned with exact report length, just get your message across well.
+**To turn in the report** please create a Wiki within your miniproject GitHub repo, as this is easy for teammates to edit concurrently.
+
 In the report, explain your results with content including:
 * Estimate the system performance with regard to false detection and false negatives.
 * How do you think the system could be improved? (E.g. accuracy, energy)
