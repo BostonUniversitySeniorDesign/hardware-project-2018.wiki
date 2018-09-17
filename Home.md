@@ -25,6 +25,7 @@ This miniproject is like that seen in certain job interviews, and tests several 
 ## Assumptions
 Due to the limited time for this project, we make simplifying assumptions:
 * You can optionally choose to have your system work only during part of a 24-hour day. For example, daylight hours or nighttime, as the algorithm needed may be different for night vs. day.
+* System need only work in one location, street, highway, etc.  Not a dead end street or alley or other location with little traffic.
 * no snow, rain, dust storm, high winds--a fair to good weather day
 * live data is not needed. While the devices have WiFi and Bluetooth, expect WiFi to be weak / unreliable.
 
