@@ -14,7 +14,7 @@ A couple things distinctive about traveling automobiles are that they are
 ## Spatial constraints
 Let's assume the automobiles are restricted to a single lane within our field of view.
 Assuming we're near at a highway interchange or intersection, automobiles tend to stay in their lane.
-Can this fact be exploited to reduce a 2-D spatial problem to a 1-D spatial problem?
+This fact can be exploited to reduce a 2-D spatial problem to a 1-D spatial problem per lane.
 
 ## Temporal constraints
 Assume most of the time the automobiles are moving at a constant rate in the field of view (at least for a given block of time).
