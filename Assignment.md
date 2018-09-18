@@ -77,5 +77,5 @@ What we are most looking for is that:
 2. This program outputs a small data file of car count vs. time, having processed the video onboard the Pi to produce this output file
 3. You generate plot(s) on your laptop having copied over this small output data file, and can explain what you did in a reasonable way.
 
-Just having unprocessed video and hand-counted cars would result in a low grade for example.
+Just having unprocessed video and hand-counted cars would be only a portion of what is required, missing the main point of processing the video to extract information.
 We are grading this having in mind that your team may never before have processed video or used computer vision/machine learning, but that you have had a signal processing and programming class.
