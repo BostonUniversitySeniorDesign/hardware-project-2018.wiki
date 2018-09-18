@@ -1,5 +1,5 @@
 
-OpenCV is not necessary for this project, but for those who so choose, here are some notes (particularly for OpenCV in Python):
+OpenCV is [not necessary](https://github.com/BostonUniversitySeniorDesign/hardware-project-2018/wiki/Non-CV-ML-approaches) for this project, but for those who so choose, here are some notes (particularly for OpenCV in Python):
 
 For any language, you don't want to compile OpenCV on a Pi Zero as that would take hours.
 For OpenCV in Python in general I simply use [opencv-python](https://pypi.org/project/opencv-python/).
