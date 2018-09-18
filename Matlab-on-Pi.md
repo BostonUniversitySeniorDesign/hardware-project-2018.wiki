@@ -6,3 +6,9 @@ On many Linux platforms including the Pi, Octave is simply installed by;
 apt install octave
 ```
 Octave is a viable means for prototype and even deployed embedded systems, particularly for those experienced with Matlab.
+
+## faster install
+In general, one can install basic features of a program by not installing additional recommended packages.
+```sh
+apt install --no-install-recommends octave
+```
