@@ -1,6 +1,11 @@
 
 [![car detection](https://img.youtube.com/vi/GdZNIYrxxik/0.jpg)](https://www.youtube.com/watch?v=GdZNIYrxxik)
 
+It is perhaps easier and certainly far less computationally expensive to solve this problem without OpenCV.
+Notice the motion signal from the PiCamera or other library.
+A big bright high SNR signal.
+Cars normally travel in lanes -- a parallel 1-D problem!
+
 ## Motivation
 Many cites and localities are interested in improving public health by encouraging larger proportions of bicycles, scooters, walking and mass transportation vs. automobiles.
 According to [WHO 2016](http://maps.who.int/airpollution/), 92% of the world's population lives in areas with air pollution exceeding WHO limits.
