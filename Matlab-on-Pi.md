@@ -9,6 +9,8 @@ Octave is a viable means for prototype and even deployed embedded systems, parti
 
 ## faster install
 In general, one can install basic features of a program by not installing additional recommended packages.
+This saves disk space and reduces install-time download data.
+One can choose to install the omitted prereqs later.
 ```sh
 apt install --no-install-recommends octave
 ```
