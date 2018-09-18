@@ -29,8 +29,9 @@ pkg install -forge -verbose pkgname
 That requires `octave-dev` and perhaps other prereqs.
 
 ## image acquisition
-There is an Octave [image acquisition package] (https://wiki.octave.org/Image_acquisition_package)
+There is an Octave 
+[image acquisition package](https://wiki.octave.org/Image_acquisition_package)
 that uses `v4l2` to access the camera via `/dev/video0`.
 
-To access the h.264 motion vectors, I would consider creating a small Python PiCamera script that writes a single difference image, and then `unread()` that image in Octave and process.
+To access the h.264 motion vectors, I would consider creating a small Python PiCamera script that writes a single difference image, and then `imread()` that image in Octave and process.
 This approach would be for those who are much  more familiar with Matlab than Python.
