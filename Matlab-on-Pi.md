@@ -7,6 +7,11 @@ apt install octave
 ```
 Octave is a viable means for prototype and even deployed embedded systems, particularly for those experienced with Matlab.
 
+## Useful commands
+
+* `whos`  list all variables in memory
+* `load('data.h5')`  (Octave only)  load all variables in HDF5 file into memory (verify with `whos`).  Matlab uses `h5read` for reading HDF5 files instead. 
+
 ## install
 In general, one can install basic features of a program by not installing additional recommended packages.
 This saves disk space and reduces install-time download data.
@@ -32,8 +37,9 @@ That requires `octave-dev` and perhaps other prereqs.
 There is an Octave 
 [image acquisition package](https://wiki.octave.org/Image_acquisition_package)
 that uses `v4l2` to access the camera via `/dev/video0`.
+However, there is no need to process raw video, since the PiCamera library outputs motion vectors for "free" from the GPU.
 
-To access the h.264 motion vectors, I would consider creating a 
+To access the h.264 motion vectors, consider a 
 [small Python PiCamera script](https://picamera.readthedocs.io/en/latest/recipes2.html#recording-motion-vector-data)
  that writes a single difference image, and then `imread()` that image in Octave and process.
-This approach would be for those who are much  more familiar with Matlab than Python.
+This approach would be for those who are much more familiar with Matlab than Python.
