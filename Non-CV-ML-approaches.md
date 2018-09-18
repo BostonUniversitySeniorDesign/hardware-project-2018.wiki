@@ -6,6 +6,9 @@ The combination of facts below can be
 with the h.264 motion compression data output for example by the 
 [PiCamera library](https://picamera.readthedocs.io/en/release-1.13/api_array.html?highlight=motion#pimotionarray).
 
+![FFT-based lane automobile detection](https://raw.githubusercontent.com/BostonUniversitySeniorDesign/hardware-project-2018/master/out.gif)
+
+
 ## Automobile characteristics
 A couple things distinctive about traveling automobiles are that they are
 * large -- the biggest things moving except perhaps for trains in most cases
