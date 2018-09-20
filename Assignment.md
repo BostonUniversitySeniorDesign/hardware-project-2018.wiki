@@ -10,7 +10,7 @@ This problem is representative of many Senior Design projects and real world pro
 Instead you have a weak CPU and mediocre sensor, and have to make relative estimates.
 
 The fundamental reason for (and expectations for) this assignment is to bring everyone's skill level up for tasks like:
-1. load an embedded computer with a program that runs by itself (without keyboard, monitor)
+1. load an embedded computer with a program that [runs by itself](https://github.com/BostonUniversitySeniorDesign/hardware-project-2018/wiki/Prototyping#running-unattended-code) (without keyboard, monitor)
 2. collect sensor (video) data and **process that data _on the embedded system_ to a small output file** (automobiles per unit time filesize is kilobytes or megabytes instead of raw video gigabytes or terabytes)
 3. basic analysis of algorithm and interpreting algorithm output (what does this plot mean, why didn't it perform as well as desired).  The plots would typically be generated on your laptop from the data file output from the Pi.
 
@@ -60,7 +60,7 @@ We do _not_ want an emailed copy of your report.
 Thanks.
 
 In the report, explain your results with content including:
-* Estimate the system performance with regard to false detection and false negatives.
+* Estimate the system performance with regard to false detection and false negatives, i.e. compare with what you counted by manually looking at a short segment of video.
 * How do you think the system could be improved? (E.g. accuracy, energy)
 * explain a bit about your chosen algorithm. Chances are you're using library functions--why did you choose them? (Performance, accuracy, ...)
 * from the output file you created (for example, CSV, HDF5, etc.) plot the estimated number of cars traveling the road segment per time interval (10 minute or less time interval)
