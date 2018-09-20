@@ -6,7 +6,9 @@ Notice the
 [motion signal](https://github.com/BostonUniversitySeniorDesign/hardware-project-2018/blob/master/motdet.py) 
 from the PiCamera library.
 A big bright high SNR signal.
-Cars normally travel in lanes -- a parallel 1-D problem!
+Cars normally travel in lanes -- a 
+[parallel 1-D](https://github.com/BostonUniversitySeniorDesign/hardware-project-2018/wiki/Non-CV-ML-approaches)
+ problem!
 
 ## Motivation
 Many cites and localities are interested in improving public health by encouraging larger proportions of bicycles, scooters, walking and mass transportation vs. automobiles.
