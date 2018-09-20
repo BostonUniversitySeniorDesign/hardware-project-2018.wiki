@@ -28,6 +28,12 @@ import cv2
 fourcc = cv2.VideoWriter_fourcc(*'MJPG')
 
 hv = cv2.VideoWriter('my.avi', fourcc, fps=10, frameSize=(640, 480))
+
+for img in imgs:
+    hv.write(img)
+
+
+hv.release()
 ```
 The "frameSize" is best set programatically (.shape of your image) because VideoWriter will silently fail and write empty files if it's not exactly right.
 
