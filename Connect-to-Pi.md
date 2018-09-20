@@ -31,3 +31,7 @@ phase2="auth=MSCHAPV2"
 }
 ```
 Note that anyone who finds your SD card would be able to read your BU Kerberos password, so I avoid using BU 802.1x WiFi with devices like the Raspberry Pi.
+
+The BU Guest WiFi can be used by emailing `ithelp@bu.edu` with:
+1. WiFi MAC address of Pi
+2. that it's for ECE Senior Design
