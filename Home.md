@@ -2,7 +2,9 @@
 [![car detection](https://img.youtube.com/vi/GdZNIYrxxik/0.jpg)](https://www.youtube.com/watch?v=GdZNIYrxxik)
 
 It is perhaps easier and certainly far less computationally expensive to solve this problem without OpenCV.
-Notice the motion signal from the PiCamera or other library.
+Notice the 
+[motion signal](https://github.com/BostonUniversitySeniorDesign/hardware-project-2018/blob/master/motdet.py) 
+from the PiCamera library.
 A big bright high SNR signal.
 Cars normally travel in lanes -- a parallel 1-D problem!
 
