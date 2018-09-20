@@ -55,9 +55,9 @@ We and your future supervisors and colleagues expect that you can make a reasona
 Roughly the equivalent of a 2 page report (not counting images, video) is expected.
 We aren't concerned with exact report length, just get your message across well.
 
-**To turn in the report** please create a Wiki within your miniproject GitHub repo, as this is easy for teammates to edit concurrently, and easy for staff to view.
-We do _not_ want an emailed copy of your report.
-Thanks.
+Please make the report as a Wiki within your miniproject GitHub repo.
+Your GitHub code & report is to be turned in **Thursday Sept 20, 2018**.
+
 
 In the report, explain your results with content including:
 * Estimate the system performance with regard to false detection and false negatives, i.e. compare with what you counted by manually looking at a short segment of video.
@@ -69,6 +69,11 @@ Remember: We are assuming this is perhaps the first time you've tried to process
 
 ## Individual contribution
 20% of the grade is based on evidence of individual contribution to the project as seen from software and design contribution.
+Your team should indicate in your Wiki who did what. For example:
+
+* Jane: coding for video acquisition, autosaving processed data to disk
+* Jack: installed OS, optimized counting algorithm parameters
+
 
 ## Scoring notes
 Again we know the counting may be rudimentary.
