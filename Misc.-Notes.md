@@ -23,3 +23,6 @@ If you find yourself with an application that needs to have X11 running, even th
    Xvfb :99 -screen 0 1024x768x16 &
    export DISPLAY=:99
    ```
+
+However, note there is a CPU cost incurred by having plots generated.
+Normally we try to avoid generating plots on the embedded system itself in remote sensing applications because of the large CPU usage needed for making plots in general.
